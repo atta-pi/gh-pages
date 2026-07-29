@@ -1,0 +1,27 @@
+{
+    "version": "https://jsonfeed.org/version/1",
+    "title": "hi",
+    "description": "",
+    "home_page_url": "https://atta-pi.github.io/gh-pages",
+    "feed_url": "https://atta-pi.github.io/gh-pages/feed.json",
+    "user_comment": "",
+    "author": {
+        "name": "me"
+    },
+    "items": [
+        {
+            "id": "https://atta-pi.github.io/gh-pages/hey.html",
+            "url": "https://atta-pi.github.io/gh-pages/hey.html",
+            "title": "hey",
+            "summary": "hi so this is one of the page i should try making some stuff uh ok",
+            "content_html": "<p>hi so this is one of the page</p>\n<p> </p>\n<p>i should try making some stuff uh ok</p>",
+            "author": {
+                "name": "me"
+            },
+            "tags": [
+            ],
+            "date_published": "2026-07-29T17:42:31+06:00",
+            "date_modified": "2026-07-29T18:03:21+06:00"
+        }
+    ]
+}

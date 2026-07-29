@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
+    <title>hi</title>
+    <link href="https://atta-pi.github.io/gh-pages/feed.xml" rel="self" />
+    <link href="https://atta-pi.github.io/gh-pages" />
+    <updated>2026-07-29T18:03:21+06:00</updated>
+    <author>
+        <name>me</name>
+    </author>
+    <id>https://atta-pi.github.io/gh-pages</id>
+
+    <entry>
+        <title>hey</title>
+        <author>
+            <name>me</name>
+        </author>
+        <link href="https://atta-pi.github.io/gh-pages/hey.html"/>
+        <id>https://atta-pi.github.io/gh-pages/hey.html</id>
+
+        <updated>2026-07-29T17:42:31+06:00</updated>
+            <summary type="html">
+                <![CDATA[
+                    hi so this is one of the page i should try making some stuff uh ok
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                <p>hi so this is one of the page</p>
+<p> </p>
+<p>i should try making some stuff uh ok</p>
+            ]]>
+        </content>
+    </entry>
+</feed>
